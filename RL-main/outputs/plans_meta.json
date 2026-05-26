@@ -1,0 +1,189 @@
+{
+  "ad4102ce-6c03-49d3-bfd7-8ab2ab816c54": {
+    "id": "ad4102ce-6c03-49d3-bfd7-8ab2ab816c54",
+    "title": "Annual Plan -1",
+    "notes": null,
+    "created_at": "20251006174937",
+    "csv_path": "outputs\\Annual_Plan_-1_plan_20251006174937.csv",
+    "months": 13,
+    "goal_amount": null,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "cc29585e-1f78-4346-914b-615fb0ba984e": {
+    "id": "cc29585e-1f78-4346-914b-615fb0ba984e",
+    "title": "Dheeraj 1",
+    "notes": null,
+    "created_at": "20251006182338",
+    "csv_path": "outputs\\Dheeraj_1_plan_20251006182338.csv",
+    "months": 13,
+    "goal_amount": null,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "66f728e3-33d6-4270-a2bb-d720172bbb82": {
+    "id": "66f728e3-33d6-4270-a2bb-d720172bbb82",
+    "title": "Vishnu",
+    "notes": null,
+    "created_at": "20251006184929",
+    "csv_path": "outputs\\Vishnu_plan_20251006184929.csv",
+    "months": 13,
+    "goal_amount": null,
+    "monthly_income": 50000.0,
+    "avg_monthly_expense": 25000.0
+  },
+  "36dc91a9-46e5-4e46-b3cb-25d6665d8c13": {
+    "id": "36dc91a9-46e5-4e46-b3cb-25d6665d8c13",
+    "title": "BMW Car",
+    "notes": null,
+    "created_at": "20251006190831",
+    "csv_path": "outputs\\BMW_Car_plan_20251006190831.csv",
+    "months": 12,
+    "goal_amount": null,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "621d712e-6f22-45e2-9976-fd29764ce50e": {
+    "id": "621d712e-6f22-45e2-9976-fd29764ce50e",
+    "title": "BMW Car",
+    "notes": null,
+    "created_at": "20251006190838",
+    "csv_path": "outputs\\BMW_Car_plan_20251006190838.csv",
+    "months": 12,
+    "goal_amount": null,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "23888b4d-38fe-40c2-a31d-f9e0a34e5e0e": {
+    "id": "23888b4d-38fe-40c2-a31d-f9e0a34e5e0e",
+    "title": "Schedule Plan",
+    "notes": null,
+    "created_at": "20251007115447",
+    "csv_path": "outputs\\Schedule_Plan_plan_20251007115447.csv",
+    "months": 13,
+    "goal_amount": null,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "857651e9-24a6-45b7-a991-dfe6504d7a16": {
+    "id": "857651e9-24a6-45b7-a991-dfe6504d7a16",
+    "title": "Schedule Plan-7",
+    "notes": null,
+    "created_at": "20251007135530",
+    "csv_path": "outputs\\Schedule_Plan-7_plan_20251007135530.csv",
+    "months": 6,
+    "goal_amount": null,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "eff1bd23-b5ec-4a23-9244-bc3b141ec618": {
+    "id": "eff1bd23-b5ec-4a23-9244-bc3b141ec618",
+    "title": "Goal Plan-5",
+    "notes": null,
+    "created_at": "20251007135558",
+    "csv_path": "outputs\\Goal_Plan-5_plan_20251007135558.csv",
+    "months": 12,
+    "goal_amount": null,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "9330ac81-fb58-43cf-ad9e-7c143b128c2b": {
+    "id": "9330ac81-fb58-43cf-ad9e-7c143b128c2b",
+    "title": "yearly plan",
+    "notes": null,
+    "created_at": "20251007155352",
+    "csv_path": "outputs\\yearly_plan_plan_20251007155352.csv",
+    "months": 12,
+    "goal_amount": null,
+    "monthly_income": 80000.0,
+    "avg_monthly_expense": 50000.0
+  },
+  "acb26326-874e-4cac-9ee9-e8f38ab55456": {
+    "id": "acb26326-874e-4cac-9ee9-e8f38ab55456",
+    "title": "Goal Plan",
+    "notes": null,
+    "created_at": "20251007171620",
+    "csv_path": "outputs\\Goal_Plan_plan_20251007171620.csv",
+    "months": 10,
+    "goal_amount": 100000.0,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "2e81e53f-cad9-488e-874a-11722601b315": {
+    "id": "2e81e53f-cad9-488e-874a-11722601b315",
+    "title": "Goal Plan",
+    "notes": null,
+    "created_at": "20251007173541",
+    "csv_path": "outputs\\Goal_Plan_plan_20251007173541.csv",
+    "months": 2,
+    "goal_amount": 100000.0,
+    "monthly_income": 70000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "5443e9e5-3862-415b-bc56-a8c982b74e5c": {
+    "id": "5443e9e5-3862-415b-bc56-a8c982b74e5c",
+    "title": "Tom's Iphone",
+    "notes": null,
+    "created_at": "20251007181942",
+    "csv_path": "outputs\\Tom's_Iphone_plan_20251007181942.csv",
+    "months": 30,
+    "goal_amount": 60000.0,
+    "monthly_income": 7000.0,
+    "avg_monthly_expense": 5000.0
+  },
+  "7a936286-0df4-4616-a501-e2ff5054d295": {
+    "id": "7a936286-0df4-4616-a501-e2ff5054d295",
+    "title": "Goal Plan",
+    "notes": null,
+    "created_at": "20251008144323",
+    "csv_path": "outputs\\Goal_Plan_plan_20251008144323.csv",
+    "months": 5,
+    "goal_amount": 100000.0,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  },
+  "ec71b199-9ce7-4623-b66c-c0985947a6d3": {
+    "id": "ec71b199-9ce7-4623-b66c-c0985947a6d3",
+    "title": "Closing the Housing Loan",
+    "notes": null,
+    "created_at": "20251008162511",
+    "csv_path": "outputs\\Closing_the_Housing_Loan_plan_20251008162511.csv",
+    "months": 12,
+    "goal_amount": 350000.0,
+    "monthly_income": 80000.0,
+    "avg_monthly_expense": 50000.0
+  },
+  "87f5d59d-9df5-4381-bf89-a2b8740e64a9": {
+    "id": "87f5d59d-9df5-4381-bf89-a2b8740e64a9",
+    "title": "Vaibhav's Luxury House",
+    "notes": null,
+    "created_at": "20251010045250",
+    "csv_path": "outputs\\Vaibhav's_Luxury_House_plan_20251010045250.csv",
+    "months": 4,
+    "goal_amount": 100000.0,
+    "monthly_income": 70000.0,
+    "avg_monthly_expense": 30000.0
+  },
+  "aa6c5b4d-c057-4f4a-938a-367d2b4fe6d2": {
+    "id": "aa6c5b4d-c057-4f4a-938a-367d2b4fe6d2",
+    "title": "Schedule Plan",
+    "notes": null,
+    "created_at": "20251011042944",
+    "csv_path": "outputs\\Schedule_Plan_plan_20251011042944.csv",
+    "months": 3,
+    "goal_amount": null,
+    "monthly_income": 30000.0,
+    "avg_monthly_expense": 15000.0
+  },
+  "bf473813-5e1c-4bbd-bbeb-53d7b95d5527": {
+    "id": "bf473813-5e1c-4bbd-bbeb-53d7b95d5527",
+    "title": "Housing Loan",
+    "notes": null,
+    "created_at": "20251011054749",
+    "csv_path": "outputs\\Housing_Loan_plan_20251011054749.csv",
+    "months": 3,
+    "goal_amount": 50000.0,
+    "monthly_income": 40000.0,
+    "avg_monthly_expense": 20000.0
+  }
+}
